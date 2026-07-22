@@ -1,0 +1,220 @@
+debug: false
+
+# AFK-proof playtime tracking
+afk:
+  enabled: true
+  timeout_seconds: 10
+  min_move_delta: 0.01
+  min_rotation_delta: 2.0
+
+confirm:
+  click_again_window_seconds: 4
+
+decay:
+  enabled: true
+  reset_required_active_minutes: 30
+  check_interval_seconds: 60
+  critical_days: 3
+
+leaderboards:
+  refresh_interval_seconds: 60
+
+hooks:
+  use_placeholderapi: true
+  use_ajleaderboards: true
+
+tags:
+  auto_swap: true
+
+tridentranks:
+  placeholders:
+    debug: false
+
+placeholder_keys:
+  rank_id: rank_id
+  rank_name: rank_name
+  staff_rank_id: staff_rank_id
+  staff_rank_name: staff_rank_name
+  title: title
+  tag: tag
+  prefix: prefix
+  suffix: suffix
+  combined: combined
+  decaying: decaying
+
+gui:
+  nexo:
+    back: back_button
+    exit: close_button
+    current_rank_logo: rank_current_logo
+    current_rank_danger_logo: rank_current_logo_danger
+    current_rank_icon: rank_current_icon
+    current_rank_safe: current_rank_safe
+    current_rank_decay: current_rank_decay
+    next_rank: rank_next_icon
+    max_rank: rank_max
+    rank_up: rank_up_button
+    rank_up_confirm: rank_up_confirm
+    titles: titles_button
+    leaderboards: leaderboards_button
+    category: leaderboard_category
+    previous_page: leaderboard_previous
+    next_page: leaderboard_next
+
+
+  player_ranks:
+    debug: false
+    title:
+      glyph: "<shift:-52><glyph:main_player_ranks_menu_gui>"
+      text: ""
+
+    items:
+      back:
+        lore:
+          - "§7Return to your profile overview."
+          - "§eClick to go back."
+      exit:
+        lore:
+          - "§7Close this menu."
+          - "§eClick to close."
+      current_rank:
+        lore:
+          - "§7Rank: §f{current_rank_name}"
+          - "§7Decay: §f{decay_status}"
+      current_rank_logo:
+        lore:
+          - "§7Your active rank logo."
+      current_rank_icon:
+        lore:
+          - "§7Your active rank icon."
+      action:
+        lore:
+          - "§7Track progress toward your next rank."
+          - "§eClick to rank up when ready."
+      next_rank:
+        lore:
+          - "§7Next: §f{next_rank_name}"
+          - "§7Needed: §f{required_hours}h"
+      titles:
+        lore:
+          - "§7Browse and equip your chat titles."
+          - "§eClick to open titles."
+      leaderboards:
+        lore:
+          - "§7View top players by category."
+          - "§eClick to open leaderboards."
+
+  leaderboards:
+    debug: false
+    navigation_debug: false
+    heads:
+      # vanilla | gui_avatars | nexo — gui_avatars needs JNNGL GUI Avatars item models on the client (e.g. TridentProfile pack or merged Nexo pack): https://github.com/JNNGL/vanilla-shaders/tree/main/gui_avatars
+      provider: "gui_avatars"
+      nexo_model: "minecraft:player_head"
+      gui_avatars:
+        rank1_model: "minecraft:avatar"
+        other_model: "minecraft:avatar_mirrored"
+    title:
+      glyphs:
+        page1: "<shift:-52><glyph:main_leaderboards1_menu_gui>"
+        page2: "<shift:-52><glyph:main_leaderboards2_menu_gui>"
+        page3: "<shift:-52><glyph:main_leaderboards3_menu_gui>"
+      default: "<shift:-52><glyph:main_leaderboards1_menu_gui>"
+      text: "LEADERBOARDS"
+
+    panel:
+      lore:
+        top1:
+          - "§6#{position} §7{panel}"
+          - "§7Player: §f{name}"
+          - "§7Value: §f{value}"
+        top2:
+          - "§7#{position} §7{panel}"
+          - "§7Player: §f{name}"
+          - "§7Value: §f{value}"
+        top3:
+          - "§c#{position} §7{panel}"
+          - "§7Player: §f{name}"
+          - "§7Value: §f{value}"
+
+    pages:
+      1:
+        left:
+          name: "Top Spender"
+          top_name_placeholder: "%buycraftAPI_top_donor_global_name_{n}%"
+          top_value_placeholder: "%buycraftAPI_top_donor_global_amount_{n}%"
+          limit: 3
+        right:
+          name: "Most Playtime"
+          top_name_placeholder: "%ajlb_lb_statistic_time_played_{n}_alltime_name%"
+          top_value_placeholder: "%ajlb_lb_statistic_time_played_{n}_alltime_value%"
+          limit: 3
+      2:
+        left:
+          name: "Most Deaths"
+          top_name_placeholder: "%ajlb_lb_statistic_deaths_{n}_alltime_name%"
+          top_value_placeholder: "%ajlb_lb_statistic_deaths_{n}_alltime_value_formatted%"
+          limit: 3
+        right:
+          name: "Most Kills"
+          top_name_placeholder: "%ajlb_lb_statistic_player_kills_{n}_alltime_name%"
+          top_value_placeholder: "%ajlb_lb_statistic_player_kills_{n}_alltime_value_formatted%"
+          limit: 3
+      3:
+        left:
+          name: "Richest Pearls"
+          top_name_placeholder: "%ajlb_lb_coinsengine_balance_raw_pearls_{n}_alltime_name%"
+          top_value_placeholder: "%ajlb_lb_coinsengine_balance_raw_pearls_{n}_alltime_value_formatted%"
+          limit: 1
+        right:
+          name: "Richest Shells"
+          top_name_placeholder: "%ajlb_lb_coinsengine_balance_raw_shells_{n}_alltime_name%"
+          top_value_placeholder: "%ajlb_lb_coinsengine_balance_raw_shells_{n}_alltime_value_formatted%"
+          limit: 1
+
+    clickable_regions:
+      titles:
+        visual_slot: 46
+        click_slots: [45, 46, 47]
+        lore:
+          - "§7Browse and equip your chat titles."
+          - "§eClick to open titles."
+      leaderboards:
+        visual_slot: 53
+        click_slots: [48, 49, 50, 51, 52, 53]
+        lore:
+          - "§7View top players by category."
+          - "§eClick to open leaderboards."
+
+    glyph:
+      enabled: false
+      slot: 30
+      slots: []
+      nexo_glyph_id: ""
+      nexo_item_id: ""
+      fallback_material: GRAY_STAINED_GLASS_PANE
+      display_name: "§8"
+      lore: []
+
+    progress:
+      enabled: true
+      item: CLOCK
+      nexo_base_id: "rank_progress_"
+      nexo_stages: []
+      filled_char: "█"
+      empty_char: "░"
+      segments: 7
+      display_name: "§aProgress"
+      lore:
+        - "§7Progress: §f{progress_bar}"
+        - "§7Hours: §f{current_hours}§7/§f{required_hours}"
+        - "§eClick to rank up when ready."
+
+    rankup:
+      item: "nexo:rank_up"
+      lore:
+        - "§7Ready for your next promotion."
+        - "§eClick to arm rank up."
+      armed_lore:
+        - "§7Rank up is armed."
+        - "§eClick again to confirm."

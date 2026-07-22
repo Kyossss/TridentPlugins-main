@@ -1,0 +1,24 @@
+name: TridentMenu
+version: '1.0.0-SNAPSHOT'
+main: me.mork.trident.menu.TridentMenu
+api-version: '1.21'
+prefix: ''
+authors: [ M0rkkk ]
+
+depend:
+  - TridentCore
+softdepend:
+  - TridentBackpack
+  - TridentRanks
+  - TridentProfile
+  - Nexo
+  - ProtocolLib
+  - HMCWraps
+  - PlaceholderAPI
+description: Central GUI & menu router for the Trident ecosystem
+
+permissions:
+  trident.menu.reload:
+    default: op
+  trident.menu.profile.keybind:
+    default: true

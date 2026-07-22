@@ -1,0 +1,251 @@
+menu:
+  id: profile
+  title: "<shift:-51><glyph:main_profile_menu_gui>"
+  size: 54
+
+stonecutter:
+  title: "<shift:-51><glyph:stonecutter_skin_gui>"
+
+tabs:
+  profile:
+    slot: 0
+    page: profile_main
+    title: "<shift:-51><glyph:main_profile_menu_gui>"
+    icon:
+      nexo: main_profile_button
+
+  socials:
+    slot: 2
+    page: socials
+    title: "<shift:-51><glyph:main_socials_menu_gui>"
+    icon:
+      nexo: main_socials_button
+
+  legacy:
+    slot: 4
+    page: legacy
+    title: "<shift:-51><glyph:main_milestones_menu_gui>"
+    icon:
+      nexo: main_legacies_button
+
+  about:
+    slot: 6
+    page: about
+    title: "<shift:-51><glyph:main_about_us_menu_gui>"
+    icon:
+      nexo: main_about_us_button
+
+  settings:
+    slot: 8
+    page: settings
+    title: "<shift:-51><glyph:main_settings_menu_gui>"
+    icon:
+      nexo: main_settings_button
+
+pages:
+  profile_main:
+    items:
+
+      # ─────────────────────────
+      # Profile picture (2x2) — do NOT include slot 37 here; that slot is the PLAYER_HEAD.
+      # Otherwise the frame can render after the head (depending on map order) and hide it.
+      # ─────────────────────────
+      profile_picture_panel:
+        slots: [28, 29, 38]
+        icon: BLACK_STAINED_GLASS_PANE
+        name: " "
+        lore: []
+
+      profile_picture:
+        slot: 37
+        icon:
+          nexo: profile_picture_body_dynamic
+        name: "&aYour Profile"
+        lore:
+          - "&7View your player profile card."
+
+      # ─────────────────────────
+      # Vertical cosmetics
+      # ─────────────────────────
+      hats:
+        slot: 22
+        icon:
+          nexo: cosmetic_hat_button
+        name: "&bHats"
+        action:
+          type: plugin
+          plugin: TridentCosmetics
+          call: openHats
+
+      backpack_skins:
+        slot: 31
+        icon:
+          nexo: cosmetic_body_button
+        name: "&bBackpack Skins"
+        action:
+          type: plugin
+          plugin: TridentCosmetics
+          call: openBackpackSkins
+
+      pets:
+        slot: 40
+        icon:
+          nexo: cosmetic_pet_button
+        name: "&bPets"
+        action:
+          type: plugin
+          plugin: TridentCosmetics
+          call: openPets
+
+      balloons:
+        slot: 49
+        icon:
+          nexo: cosmetic_balloon_button
+        name: "&bBalloons"
+        action:
+          type: plugin
+          plugin: TridentCosmetics
+          call: openBalloons
+
+      cosmetics_hub:
+        slot: 33
+        icon:
+          nexo: appearance_button
+        name: "&9Cosmetics"
+        lore:
+          - "&7Open the cosmetics menu."
+
+      cosmetics_hub_filler_1:
+        slot: 23
+        icon: BLACK_STAINED_GLASS_PANE
+        name: "&9Cosmetics"
+        lore:
+          - "&7Open the cosmetics menu."
+
+      cosmetics_hub_filler_2:
+        slot: 24
+        icon: BLACK_STAINED_GLASS_PANE
+        name: "&9Cosmetics"
+        lore:
+          - "&7Open the cosmetics menu."
+
+      cosmetics_hub_filler_3:
+        slot: 32
+        icon: BLACK_STAINED_GLASS_PANE
+        name: "&9Cosmetics"
+        lore:
+          - "&7Open the cosmetics menu."
+
+      cmi_utilities:
+        slot: 35
+        icon:
+          nexo: warps_button
+        name: "&dUtilities"
+        lore:
+          - "&7Homes, TPA, and warps."
+        action:
+          type: plugin
+          plugin: CMI
+          call: openUtilities
+
+      currency:
+        slot: 41
+        icon:
+          nexo: current_currency_count_button
+        name: "&eCurrency"
+        lore:
+          # ExcellentEconomy: IDs must match your currency files. Formatted lines use each currency's Format in EE config (name, symbol/glyph, amount).
+          - "&f%coinsengine_balance_pearls%"
+          - "&f%coinsengine_balance_shells%"
+
+      backpack:
+        slot: 50
+        icon:
+          nexo: current_backpack_tier_button
+        name: "&aBackpack"
+        action:
+          type: plugin
+          plugin: TridentBackpack
+          call: openBackpack
+
+      ranks:
+        slot: 52
+        icon:
+          nexo: ranks_button
+        name: "&6Your Rank"
+        lore:
+          - "&7View your current rank."
+          - "&7Track progress, rewards, and tags."
+
+      ranks_filler_1:
+        slot: 42
+        icon: BLACK_STAINED_GLASS_PANE
+        name: "&6Your Rank"
+        lore:
+          - "&7View your current rank."
+          - "&7Track progress, rewards, and tags."
+
+      ranks_filler_2:
+        slot: 43
+        icon: BLACK_STAINED_GLASS_PANE
+        name: "&6Your Rank"
+        lore:
+          - "&7View your current rank."
+          - "&7Track progress, rewards, and tags."
+
+      ranks_filler_3:
+        slot: 51
+        icon: BLACK_STAINED_GLASS_PANE
+        name: "&6Your Rank"
+        lore:
+          - "&7View your current rank."
+          - "&7Track progress, rewards, and tags."
+
+      stonkz_market:
+        slot: 44
+        icon: economy_shop_button
+        name: "&eStonkz Market"
+        action:
+          type: command
+          command: "/market"
+
+      auction_house:
+        slot: 53
+        icon:
+          nexo: auction_house_button
+        name: "&aAuction House"
+        action:
+          type: command
+          command: "/ah"
+
+  socials:
+    items:
+      friends:
+        slot: 22
+        icon:
+          nexo: main_socials_button
+        name: "&aFriends"
+
+  legacy:
+    items:
+      achievements:
+        slot: 22
+        icon:
+          nexo: main_legacies_button
+        name: "&eYour Legacy"
+
+  about:
+    items:
+      info:
+        slot: 22
+        icon:
+          nexo: main_about_us_button
+        name: "&bAbout Trident"
+
+  settings:
+    items:
+      preferences:
+        slot: 22
+        icon:
+          nexo: main_settings_button
+        name: "&7Settings"

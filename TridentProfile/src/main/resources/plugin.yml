@@ -1,0 +1,25 @@
+name: TridentProfile
+version: '1.0.0-SNAPSHOT'
+main: me.mork.trident.profile.TridentProfile
+api-version: '1.21'
+authors: [ M0rkkk ]
+description: Fancy Player Models + GUI Avatars pack support and profile head items for TridentMenu.
+softdepend:
+  - TridentCore
+commands:
+  tridentprofile:
+    description: TridentProfile admin commands.
+    usage: /trident profile reload
+    aliases: [tprofile]
+    permission: trident.profile.reload
+  profilereload:
+    description: Reloads a player's profile head display and resource-pack state.
+    usage: /profilereload [player]
+    permission: tridentprofile.reload
+permissions:
+  trident.profile.reload:
+    description: Allows reloading TridentProfile runtime/config.
+    default: op
+  tridentprofile.reload:
+    description: Allows forcing a profile display reload.
+    default: op

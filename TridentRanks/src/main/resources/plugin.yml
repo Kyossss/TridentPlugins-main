@@ -1,0 +1,42 @@
+name: TridentRanks
+version: '1.0.0-SNAPSHOT'
+main: me.mork.trident.ranks.TridentRanks
+api-version: '1.21'
+authors: [ M0rkkk ]
+depend:
+  - TridentCore
+softdepend:
+  - PlaceholderAPI
+  - AJLeaderboards
+  - TAB
+  - Nexo
+commands:
+  tridentranks:
+    description: "TridentRanks admin commands"
+    usage: "/trident ranks <subcommand>"
+    aliases: [tranks]
+    permission: trident.ranks.admin
+  titles:
+    usage: /titles
+permissions:
+  trident.ranks.admin:
+    default: op
+    children:
+      trident.ranks.set: true
+      trident.ranks.remove: true
+      trident.ranks.addplaytime: true
+      trident.ranks.resetdecay: true
+      trident.ranks.reload: true
+      trident.ranks.info: true
+  trident.ranks.set:
+    default: op
+  trident.ranks.remove:
+    default: op
+  trident.ranks.addplaytime:
+    default: op
+  trident.ranks.resetdecay:
+    default: op
+  trident.ranks.reload:
+    default: op
+  trident.ranks.info:
+    default: op

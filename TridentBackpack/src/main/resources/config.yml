@@ -1,0 +1,290 @@
+# =====================================================
+# TridentBackpack Configuration
+# =====================================================
+# This file is data-driven and matches current code.
+# Unused sections have been removed to avoid confusion.
+# =====================================================
+
+backpack:
+
+  # ---------------------------------------------------
+  # PAGE DEFINITIONS
+  # ---------------------------------------------------
+  pages:
+
+    # ========================
+    # PAGE 1 (DEFAULT)
+    # ========================
+    1:
+      page-unlock:
+        type: FREE
+
+      tiers:
+        1:
+          unlock:
+            type: FREE
+          features:
+            slots: 9
+
+        2:
+          unlock:
+            type: PEARL
+            cost: 100
+          features:
+            slots: 18
+
+        3:
+          unlock:
+            type: RANK
+            rank: Scout
+          features:
+            slots: 27
+
+        4:
+          unlock:
+            type: PEARL
+            cost: 250
+          features:
+            slots: 36
+
+        5:
+          unlock:
+            type: RANK
+            rank: Veteran
+          features:
+            slots: 45
+
+    # ========================
+    # PAGE 2
+    # ========================
+    2:
+      page-unlock:
+        type: RANK
+        rank: Elite
+
+      tiers:
+        1:
+          unlock:
+            type: FREE
+          features:
+            slots: 9
+
+        2:
+          unlock:
+            type: PEARL
+            cost: 300
+          features:
+            slots: 18
+
+        3:
+          unlock:
+            type: RANK
+            rank: Captain
+          features:
+            slots: 27
+
+        4:
+          unlock:
+            type: PEARL
+            cost: 600
+          features:
+            slots: 36
+
+        5:
+          unlock:
+            type: RANK
+            rank: Master
+          features:
+            slots: 45
+    # ========================
+    # PAGE 3
+    # ========================
+    3:
+      page-unlock:
+        type: PEARL
+        cost: 900
+
+      tiers:
+        1:
+          unlock:
+            type: FREE
+          features:
+            slots: 9
+
+        2:
+          unlock:
+            type: SHELL
+            cost: 250
+          features:
+            slots: 18
+
+        3:
+          unlock:
+            type: SHELL
+            cost: 250
+          features:
+            slots: 27
+
+        4:
+          unlock:
+            type: SHELL
+            cost: 250
+          features:
+            slots: 36
+
+        5:
+          unlock:
+            type: SHELL
+            cost: 250
+          features:
+            slots: 45
+
+    # ========================
+    # PAGE 4
+    # ========================
+    4:
+      page-unlock:
+        type: PEARL
+        cost: 1300
+
+      tiers:
+        1:
+          unlock:
+            type: FREE
+          features:
+            slots: 9
+
+        2:
+          unlock:
+            type: SHELL
+            cost: 250
+          features:
+            slots: 18
+
+        3:
+          unlock:
+            type: SHELL
+            cost: 250
+          features:
+            slots: 27
+
+        4:
+          unlock:
+            type: SHELL
+            cost: 250
+          features:
+            slots: 36
+
+        5:
+          unlock:
+            type: SHELL
+            cost: 250
+          features:
+            slots: 45
+
+    # ========================
+    # PAGE 5
+    # ========================
+    5:
+      page-unlock:
+        type: PEARL
+        cost: 1700
+
+      tiers:
+        1:
+          unlock:
+            type: FREE
+          features:
+            slots: 9
+
+        2:
+          unlock:
+            type: SHELL
+            cost: 250
+          features:
+            slots: 18
+
+        3:
+          unlock:
+            type: SHELL
+            cost: 250
+          features:
+            slots: 27
+
+        4:
+          unlock:
+            type: SHELL
+            cost: 250
+          features:
+            slots: 36
+
+        5:
+          unlock:
+            type: SHELL
+            cost: 250
+          features:
+            slots: 45
+
+  # ---------------------------------------------------
+  # UI CONFIGURATION (USED BY CODE)
+  # ---------------------------------------------------
+  ui:
+    title: "<shift:-49><glyph:main_backpack_menu_gui>"
+
+    locked-slot:
+      material: WHITE_STAINED_GLASS_PANE
+      nexo: backpack_locked_icon
+
+    # Used only for unlock animation frames (not as storage filler)
+    unlocked-slot:
+      material: BLACK_STAINED_GLASS_PANE
+      nexo: backpack_unlocked_icon
+
+    unlock-animation:
+      enabled: true
+      slot-delay-ticks: 3
+
+    # Tier progress bar glyphs (slot 49)
+    tier-progress:
+      1: bar_1
+      2: bar_2
+      3: bar_3
+      4: bar_4
+      5: bar_5
+
+    # Navigation arrows (bottom row)
+    navigation:
+      prev-page:
+        material: ARROW
+        nexo: left_arrow
+
+      next-page:
+        material: ARROW
+        nexo: right_arrow
+
+    # Tier unlock confirmation GUI
+    confirm:
+      title: "<glyph.confirm> Confirm Tier {tier}"
+
+      confirm-button:
+        material: LIME_STAINED_GLASS_PANE
+        nexo: glyph.confirm_yes
+        name: "<green>Confirm Unlock"
+        lore:
+          - "<gray>Unlock this tier."
+
+      cancel-button:
+        material: RED_STAINED_GLASS_PANE
+        nexo: glyph.confirm_no
+        name: "<red>Cancel"
+        lore:
+          - "<gray>Return without unlocking."
+
+  # ---------------------------------------------------
+  # DEBUG OPTIONS
+  # ---------------------------------------------------
+  debug:
+    economy-checks: false
+    storage: false
+    unlocks: false
+    ui: false

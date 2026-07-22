@@ -1,0 +1,16 @@
+# IntelliJ / JetBrains
+.idea/
+*.iml
+out/
+
+# Java / build
+**/target/
+**/build/
+**/.gradle/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

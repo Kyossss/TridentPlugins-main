@@ -1,0 +1,12 @@
+# Set true to log menu clicks, tab routing, and advancement intercept (ProtocolLib).
+# Turn off after diagnosing — can be noisy.
+debug-menu: false
+
+# Profile menu portrait (menus/profile.yml item id profile_picture):
+# - fancy_cmd — JNNGL Fancy Player Models: CUSTOM_MODEL_DATA on PLAYER_HEAD (needs TridentProfile pack).
+#   If you see a purple/black checkerboard in the slot, try Video Settings → Graphics: Fabulous, or use gui_avatars.
+# - gui_avatars — Same 2D portrait style as TridentRanks leaderboards (ITEM_MODEL minecraft:avatar; needs same pack).
+# - vanilla — Small vanilla player head only (no pack features in that slot).
+profile-portrait-mode: fancy_cmd
+# When profile-portrait-mode is gui_avatars: item model id (same keys as leaderboards, e.g. minecraft:avatar_mirrored).
+profile-gui-avatars-item-model: minecraft:avatar

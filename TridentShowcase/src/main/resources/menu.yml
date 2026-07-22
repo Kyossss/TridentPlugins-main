@@ -1,0 +1,17 @@
+# TridentShowcase — catalog + placed showcases (edit when server is stopped when possible)
+#
+# catalog.<id>:
+#   display-name: Shown in GUIs (MiniMessage or plain text)
+#   nexo-id:      Nexo item id (must exist in Nexo)
+#   price:        Unit price (long, matches TridentCore / CoinsEngine currency)
+#   stock:        Items in stock, or -1 for unlimited
+#
+# showcases.<placement-uuid>:
+#   catalog-key:  Key under catalog
+#   world:        Bukkit world name
+#   x, y, z:      Armor stand position (plugin writes center + offset)
+#   entity-uuid:  Optional; updated at runtime
+
+catalog: {}
+
+showcases: {}

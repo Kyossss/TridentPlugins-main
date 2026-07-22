@@ -1,0 +1,305 @@
+# Authoritative rank definitions.
+# type: staff | playtime | top_holder | leaderboard
+ranks:
+  owner:
+    type: staff
+    display: "&4Owner"
+    prefix: "&4[Owner]"
+    color: "&4"
+    weight: 100
+    permission: "tridentranks.staff.owner"
+    nexo: { glyph: "", icon: "owner_icon", logo: "owner_rank" }
+
+  moderator:
+    type: staff
+    display: "&9Moderator"
+    prefix: "&9[Moderator]"
+    color: "&9"
+    weight: 90
+    permission: "tridentranks.staff.moderator"
+    nexo: { glyph: "", icon: "moderator_icon", logo: "moderator_rank" }
+
+  admin:
+    type: staff
+    display: "&cAdmin"
+    prefix: "&c[Admin]"
+    color: "&c"
+    weight: 95
+    permission: "tridentranks.staff.admin"
+    nexo: { glyph: "", icon: "admin_icon", logo: "admin_rank" }
+
+  artisan:
+    type: staff
+    display: "&dArtisan"
+    prefix: "&d[Artisan]"
+    color: "&d"
+    weight: 70
+    permission: "tridentranks.staff.artisan"
+    nexo: { glyph: "", icon: "artisan_icon", logo: "artisan_rank" }
+
+  creator:
+    type: staff
+    display: "&5Creator"
+    prefix: "&5[Creator]"
+    color: "&5"
+    weight: 80
+    permission: "tridentranks.staff.creator"
+    nexo: { glyph: "", icon: "creator_icon", logo: "creator_rank" }
+
+  streamer:
+    type: staff
+    display: "&bStreamer"
+    prefix: "&b[Streamer]"
+    color: "&b"
+    weight: 75
+    permission: "tridentranks.staff.streamer"
+    nexo: { glyph: "", icon: "streamer_icon", logo: "streamer_rank" }
+
+  developer:
+    type: staff
+    display: "&3Developer"
+    prefix: "&3[Developer]"
+    color: "&3"
+    weight: 85
+    permission: "tridentranks.staff.developer"
+    nexo: { glyph: "", icon: "developer_icon", logo: "developer_rank" }
+
+  newbie:
+    type: playtime
+    display: "&7Newbie"
+    prefix: "&7[Newbie]"
+    color: "&7"
+    playtime-minutes: 0
+    decay: { enabled: true, after: "21d", step: "4d" }
+    nexo: { glyph: "", icon: "rank_0_newbie_icon", logo: "rank_0_newbie" }
+
+  settler:
+    type: playtime
+    display: "&aSettler"
+    prefix: "&a[Settler]"
+    color: "&a"
+    playtime-minutes: 360
+    decay: { enabled: true, after: "21d", step: "4d" }
+    nexo: { glyph: "", icon: "rank_1_settler_icon", logo: "rank_1_settler" }
+
+  scout:
+    type: playtime
+    display: "&2Scout"
+    prefix: "&2[Scout]"
+    color: "&2"
+    playtime-minutes: 720
+    decay: { enabled: true, after: "21d", step: "4d" }
+    nexo: { glyph: "", icon: "rank_2_scout_icon", logo: "rank_2_scout" }
+
+  explorer:
+    type: playtime
+    display: "&3Explorer"
+    prefix: "&3[Explorer]"
+    color: "&3"
+    playtime-minutes: 1440
+    decay: { enabled: true, after: "21d", step: "4d" }
+    nexo: { glyph: "", icon: "rank_3_explorer_icon", logo: "rank_3_explorer" }
+
+  survivor:
+    type: playtime
+    display: "&bSurvivor"
+    prefix: "&b[Survivor]"
+    color: "&b"
+    playtime-minutes: 2880
+    decay: { enabled: true, after: "21d", step: "4d" }
+    nexo: { glyph: "", icon: "rank_4_survivor_icon", logo: "rank_4_survivor" }
+
+  dweller:
+    type: playtime
+    display: "&9Dweller"
+    prefix: "&9[Dweller]"
+    color: "&9"
+    playtime-minutes: 4320
+    decay: { enabled: true, after: "21d", step: "4d" }
+    nexo: { glyph: "", icon: "rank_5_dweller_icon", logo: "rank_5_dweller" }
+
+  nomad:
+    type: playtime
+    display: "&1Nomad"
+    prefix: "&1[Nomad]"
+    color: "&1"
+    playtime-minutes: 7200
+    decay: { enabled: true, after: "21d", step: "4d" }
+    nexo: { glyph: "", icon: "rank_6_nomad_icon", logo: "rank_6_nomad" }
+
+  veteran:
+    type: playtime
+    display: "&6Veteran"
+    prefix: "&6[Veteran]"
+    color: "&6"
+    playtime-minutes: 14400
+    decay: { enabled: true, after: "21d", step: "4d" }
+    nexo: { glyph: "", icon: "rank_7_veteran_icon", logo: "rank_7_veteran" }
+
+  elite:
+    type: playtime
+    display: "&eElite"
+    prefix: "&e[Elite]"
+    color: "&e"
+    playtime-minutes: 21600
+    decay: { enabled: true, after: "21d", step: "4d" }
+    nexo: { glyph: "", icon: "rank_8_elite_icon", logo: "rank_8_elite" }
+
+  captain:
+    type: playtime
+    display: "&cCaptain"
+    prefix: "&c[Captain]"
+    color: "&c"
+    playtime-minutes: 28800
+    decay: { enabled: true, after: "21d", step: "4d" }
+    nexo: { glyph: "", icon: "rank_9_captain_icon", logo: "rank_9_captain" }
+
+  master:
+    type: playtime
+    display: "&dMaster"
+    prefix: "&d[Master]"
+    color: "&d"
+    playtime-minutes: 43200
+    decay: { enabled: true, after: "21d", step: "4d" }
+    nexo: { glyph: "", icon: "rank_10_master_icon", logo: "rank_10_master" }
+
+  titan:
+    type: top_holder
+    display: "&5Titan"
+    prefix: "&5[Titan]"
+    color: "&5"
+    playtime-minutes: 0
+    decay: { enabled: true, after: "7d", step: "2d" }
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  pantheon:
+    type: top_holder
+    display: "&6Pantheon"
+    prefix: "&6[Pantheon]"
+    color: "&6"
+    playtime-minutes: 0
+    decay: { enabled: true, after: "7d", step: "2d" }
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  olympian:
+    type: top_holder
+    display: "&eOlympian"
+    prefix: "&e[Olympian]"
+    color: "&e"
+    playtime-minutes: 0
+    decay: { enabled: true, after: "7d", step: "2d" }
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  thanatos:
+    type: leaderboard
+    display: "&4Thanatos"
+    prefix: "&4[Thanatos]"
+    color: "&4"
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  cursed:
+    type: leaderboard
+    display: "&8Cursed"
+    prefix: "&8[Cursed]"
+    color: "&8"
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  haunted:
+    type: leaderboard
+    display: "&7Haunted"
+    prefix: "&7[Haunted]"
+    color: "&7"
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  ares:
+    type: leaderboard
+    display: "&cAres"
+    prefix: "&c[Ares]"
+    color: "&c"
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  ravager:
+    type: leaderboard
+    display: "&4Ravager"
+    prefix: "&4[Ravager]"
+    color: "&4"
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  slayer:
+    type: leaderboard
+    display: "&6Slayer"
+    prefix: "&6[Slayer]"
+    color: "&6"
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  loki:
+    type: leaderboard
+    display: "&aLoki"
+    prefix: "&a[Loki]"
+    color: "&a"
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  rogue:
+    type: leaderboard
+    display: "&2Rogue"
+    prefix: "&2[Rogue]"
+    color: "&2"
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  outlaw:
+    type: leaderboard
+    display: "&8Outlaw"
+    prefix: "&8[Outlaw]"
+    color: "&8"
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  shell_hoarder:
+    type: leaderboard
+    display: "&3Shell Hoarder"
+    prefix: "&3[Shell Hoarder]"
+    color: "&3"
+    nexo: { glyph: "", icon: "", logo: "" }
+
+  pearlmidas:
+    type: leaderboard
+    display: "&dPearlMidas"
+    prefix: "&d[PearlMidas]"
+    color: "&d"
+    nexo: { glyph: "", icon: "", logo: "" }
+
+# Top holder tuning remains configurable and not hardcoded.
+top_holder:
+  unlock_days_playtime: 30
+  max_holders: 3
+  decay:
+    enabled: true
+    after: "7d"
+    step: "2d"
+
+leaderboard_titles:
+  most_deaths: { top1: thanatos, top2: cursed, top3: haunted }
+  most_kills: { top1: ares, top2: ravager, top3: slayer }
+  most_wanted: { top1: loki, top2: rogue, top3: outlaw }
+  topshell: shell_hoarder
+  toppearls: pearlmidas
+
+# TAB-ready templates per rank
+rank_display:
+  newbie: { display_name: "&7Newbie", prefix_template: "&7[Newbie]", suffix_template: "", color: "&7", decaying_text: "&c⚠" }
+  settler: { display_name: "&aSettler", prefix_template: "&a[Settler]", suffix_template: "", color: "&a", decaying_text: "&c⚠" }
+  scout: { display_name: "&2Scout", prefix_template: "&2[Scout]", suffix_template: "", color: "&2", decaying_text: "&c⚠" }
+  explorer: { display_name: "&3Explorer", prefix_template: "&3[Explorer]", suffix_template: "", color: "&3", decaying_text: "&c⚠" }
+  survivor: { display_name: "&bSurvivor", prefix_template: "&b[Survivor]", suffix_template: "", color: "&b", decaying_text: "&c⚠" }
+  dweller: { display_name: "&9Dweller", prefix_template: "&9[Dweller]", suffix_template: "", color: "&9", decaying_text: "&c⚠" }
+  nomad: { display_name: "&1Nomad", prefix_template: "&1[Nomad]", suffix_template: "", color: "&1", decaying_text: "&c⚠" }
+  veteran: { display_name: "&6Veteran", prefix_template: "&6[Veteran]", suffix_template: "", color: "&6", decaying_text: "&c⚠" }
+  elite: { display_name: "&eElite", prefix_template: "&e[Elite]", suffix_template: "", color: "&e", decaying_text: "&c⚠" }
+  captain: { display_name: "&cCaptain", prefix_template: "&c[Captain]", suffix_template: "", color: "&c", decaying_text: "&c⚠" }
+  master: { display_name: "&dMaster", prefix_template: "&d[Master]", suffix_template: "", color: "&d", decaying_text: "&c⚠" }
+  owner: { display_name: "&4Owner", prefix_template: "&4[Owner]", suffix_template: "", color: "&4", decaying_text: "" }
+  moderator: { display_name: "&9Moderator", prefix_template: "&9[Moderator]", suffix_template: "", color: "&9", decaying_text: "" }
+  admin: { display_name: "&cAdmin", prefix_template: "&c[Admin]", suffix_template: "", color: "&c", decaying_text: "" }
+  artisan: { display_name: "&dArtisan", prefix_template: "&d[Artisan]", suffix_template: "", color: "&d", decaying_text: "" }
+  creator: { display_name: "&5Creator", prefix_template: "&5[Creator]", suffix_template: "", color: "&5", decaying_text: "" }
+  streamer: { display_name: "&bStreamer", prefix_template: "&b[Streamer]", suffix_template: "", color: "&b", decaying_text: "" }
+  developer: { display_name: "&3Developer", prefix_template: "&3[Developer]", suffix_template: "", color: "&3", decaying_text: "" }

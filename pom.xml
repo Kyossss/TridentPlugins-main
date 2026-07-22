@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>me.mork.trident</groupId>
+    <artifactId>trident-plugins</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <properties>
+        <devServerPluginsDir>${maven.multiModuleProjectDirectory}/build</devServerPluginsDir>
+    </properties>
+
+    <!-- ✅ This supplies versions to child-module dependencies -->
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>me.mork.trident</groupId>
+                <artifactId>trident-core</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>me.mork.trident</groupId>
+                <artifactId>trident-ranks</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>me.mork.trident</groupId>
+                <artifactId>trident-backpack</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>me.mork.trident</groupId>
+                <artifactId>trident-menu</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>me.mork.trident</groupId>
+                <artifactId>trident-profile</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>me.mork.trident</groupId>
+                <artifactId>trident-showcase</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <modules>
+        <module>TridentCore</module>
+        <module>TridentRanks</module>
+        <module>TridentBackpack</module>
+        <module>TridentMenu</module>
+        <module>TridentProfile</module>
+        <module>TridentLands</module>
+        <module>TridentShowcase</module>
+    </modules>
+</project>

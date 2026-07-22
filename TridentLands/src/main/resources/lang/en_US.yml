@@ -1,0 +1,10 @@
+messages:
+  no-permission: "<red>No permission."
+  claim-created: "<green>Chunk claimed."
+  claim-denied: "<red>You cannot claim here."
+  claim-unclaimed: "<yellow>Chunk unclaimed."
+  enter-claim: "&aEntering claim <e>{claim}"
+  leave-claim: "&7You left claim <f>{claim}"
+  tax-warning: "<yellow>Your claim tax is due soon."
+  market-purchase: "<green>You purchased claim <e>{claim}</e>."
+  admin-notice: "<red>[Admin] {message}"

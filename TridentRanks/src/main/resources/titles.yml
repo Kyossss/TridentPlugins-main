@@ -1,0 +1,19 @@
+titles:
+  builder:
+    display: "&dThe Builder"
+    permission: "tridentranks.title.builder"
+    safe_confirm: false
+    gui_item:
+      material: NAME_TAG
+  survivor:
+    display: "&aThe Survivor"
+    permission: "tridentranks.title.survivor"
+    safe_confirm: false
+    gui_item:
+      material: EMERALD
+  conqueror:
+    display: "&6The Conqueror"
+    permission: "tridentranks.title.conqueror"
+    safe_confirm: true
+    gui_item:
+      material: GOLDEN_SWORD

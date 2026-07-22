@@ -1,0 +1,39 @@
+name: TridentLands
+version: ${version}
+main: com.trident.lands.TridentLandsPlugin
+api-version: "1.21"
+author: M0rkkk
+description: Premium scalable land-claim system.
+commands:
+  lands:
+    description: Main TridentLands command
+    usage: /lands <subcommand>
+    aliases: [land, tridentlands]
+permissions:
+  tridentlands.admin:
+    default: op
+    description: Full administrative access.
+  tridentlands.admin.settings:
+    default: op
+    description: Access admin settings GUI.
+  tridentlands.bypass:
+    default: op
+    description: Bypass protection checks.
+  tridentlands.autoclaim:
+    default: false
+    description: Allows auto-claim while moving.
+  tridentlands.settings:
+    default: true
+    description: Access claim settings.
+  tridentlands.market:
+    default: true
+    description: Access marketplace commands.
+  tridentlands.ally:
+    default: true
+    description: Use alliance commands.
+  tridentlands.snapshot:
+    default: op
+    description: Use snapshot create/restore.
+  tridentlands.events:
+    default: op
+    description: Manage land events.

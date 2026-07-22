@@ -1,0 +1,21 @@
+name: TridentShowcase
+version: '${project.version}'
+main: me.mork.trident.showcase.TridentShowcase
+api-version: '1.21'
+authors: [ M0rkkk ]
+softdepend:
+  - TridentCore
+  - Nexo
+description: Nexo rotating showcase displays with purchase GUIs
+
+commands:
+  ts:
+    description: TridentShowcase admin and shop commands
+    aliases: [ tridentshowcase ]
+    permission: trident.showcase.use
+
+permissions:
+  trident.showcase.use:
+    default: true
+  trident.showcase.admin:
+    default: op

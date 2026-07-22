@@ -1,0 +1,24 @@
+categories:
+  category_1:
+    display: "Top Deaths"
+    aj_key: "top_deaths"
+    tags:
+      top1: "&c[Deaths #1]"
+      top2: "&7[Deaths #2]"
+      top3: "&6[Deaths #3]"
+    icon:
+      top1: rank_1st_olympian_icon
+      top2: rank_2nd_pantheon_icon
+      top3: rank_3rd_titan_icon
+
+  category_2:
+    display: "Top Kills"
+    aj_key: "top_kills"
+    tags:
+      top1: "&6[Kills #1]"
+      top2: "&7[Kills #2]"
+      top3: "&c[Kills #3]"
+    icon:
+      top1: rank_1st_olympian_icon
+      top2: rank_2nd_pantheon_icon
+      top3: rank_3rd_titan_icon

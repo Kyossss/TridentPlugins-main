@@ -1,0 +1,25 @@
+# Bundled resource pack mirrors JNNGL vanilla-shaders (same assets can live in Nexo instead):
+#   Profile — Fancy Player Models: https://github.com/JNNGL/vanilla-shaders/tree/main/fancy_player_models
+#   Leaderboards — GUI Avatars (item models; shares Fancy core shader): https://github.com/JNNGL/vanilla-shaders/tree/main/gui_avatars
+# Fancy CMD→3D needs assets/minecraft/items/player_head.json on 1.21.4+ (not only models/item/player_head.json).
+cache-ttl-minutes: 30
+skin-check-interval-seconds: 120
+skin-apply-delay-seconds: 3
+debug: false
+resource-pack:
+  enabled: true
+  host: "0.0.0.0"
+  port: 8930
+  # URL must be reachable FROM THE PLAYER'S PC (use your server's public host/IP, not 127.0.0.1 for remote clients).
+  # Server log lines for *this* pack say "TridentProfile pack" — other plugins' packs (e.g. Nexo) use different UUIDs.
+  public-url: "http://127.0.0.1:8930"
+  required: false
+  prompt: "&7Loading profile resources..."
+  # Ticks after join before sending this pack (lets Nexo apply first so our nexo item override wins).
+  join-delay-ticks: 100
+  # Optional second send (ticks after the first). Set to 0 to disable.
+  restack-delay-after-first-ticks: 80
+  # Threshold for bundled assets/minecraft/items/player_head.json range_dispatch (default 1).
+  # Applied via Paper item CUSTOM_MODEL_DATA float component (not legacy meta-only CMD).
+  fancy-player-model:
+    custom-model-data: 1

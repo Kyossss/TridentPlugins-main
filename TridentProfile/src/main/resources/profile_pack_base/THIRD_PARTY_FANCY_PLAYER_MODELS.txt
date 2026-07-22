@@ -1,0 +1,7 @@
+Fancy Player Models (core shaders + player_head / player_model)
+Source: https://github.com/JNNGL/vanilla-shaders/tree/main/fancy_player_models
+License: MIT (see upstream repository LICENSE)
+
+TridentMenu profile slot: does not apply custom model data in the inventory GUI so the
+client uses the vanilla player-head special model (skin binds reliably). Fancy CMD is
+still used outside menus where builtin/entity + shaders apply.

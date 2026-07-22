@@ -1,0 +1,151 @@
+gui:
+  template: default
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    name: " "
+    lore: []
+
+claim-menu:
+  title: "&6Claim Menu"
+  size: 27
+  members:
+    slot: 11
+    material: PLAYER_HEAD
+    name: "&eMembers"
+    lore:
+      - "&7Manage trust and roles."
+  settings:
+    slot: 13
+    material: REDSTONE
+    name: "&cSettings"
+    lore:
+      - "&7Open claim settings."
+  expand:
+    slot: 15
+    material: GRASS_BLOCK
+    name: "&aExpand Claim"
+    lore:
+      - "&7Expand your claim."
+
+admin-menu:
+  title: "&cLands Admin"
+  size: 27
+  max-chunks:
+    slot: 10
+    material: PAPER
+    name: "&eMax Chunks"
+    lore:
+      - "&7Current: &f{value}"
+      - "&8Click to increase by 10"
+  claim-cost:
+    slot: 12
+    material: GOLD_INGOT
+    name: "&6Cost Per Chunk"
+    lore:
+      - "&7Current: &f{value}"
+      - "&8Click to increase by 25"
+  teleport-delay:
+    slot: 14
+    material: CLOCK
+    name: "&bTeleport Delay"
+    lore:
+      - "&7Current: &f{value}s"
+      - "&8Click to increase by 1s"
+  protection-toggle:
+    slot: 16
+    material: SHIELD
+    name: "&aBlock Break Protection"
+    lore:
+      - "&7Current: &f{value}"
+      - "&8Click to toggle"
+
+claim-settings-menu:
+  title: "&6Claim Settings"
+  size: 27
+  pvp:
+    slot: 10
+    material: DIAMOND_SWORD
+    name: "&cPVP"
+    lore:
+      - "&7Current: &f{value}"
+  mob-spawn:
+    slot: 11
+    material: ZOMBIE_HEAD
+    name: "&aMob Spawn"
+    lore:
+      - "&7Current: &f{value}"
+  explosions:
+    slot: 12
+    material: TNT
+    name: "&cExplosions"
+    lore:
+      - "&7Current: &f{value}"
+  redstone:
+    slot: 13
+    material: REDSTONE
+    name: "&6Redstone"
+    lore:
+      - "&7Current: &f{value}"
+  chest-access:
+    slot: 14
+    material: CHEST
+    name: "&eChest Access"
+    lore:
+      - "&7Current: &f{value}"
+  rename:
+    slot: 15
+    material: NAME_TAG
+    name: "&bRename Claim"
+    lore:
+      - "&7Click to auto-rename"
+  icon:
+    slot: 16
+    material: ITEM_FRAME
+    name: "&dClaim Icon"
+    lore:
+      - "&7Click to cycle icon"
+
+upgrade-menu:
+  title: "&bClaim Upgrades"
+  size: 27
+  upgrade:
+    slot: 13
+    material: NETHER_STAR
+    name: "&eUpgrade Tier"
+    lore:
+      - "&7Current: &f{value}"
+      - "&8Click to upgrade"
+
+admin-settings-menu:
+  title: "&cAdmin Settings"
+  size: 27
+  tax-enabled:
+    slot: 10
+    material: CLOCK
+    name: "&6Tax Enabled"
+    lore:
+      - "&7Current: &f{value}"
+  claim-cost:
+    slot: 11
+    material: GOLD_INGOT
+    name: "&eClaim Cost"
+    lore:
+      - "&7Current: &f{value}"
+  upgrade-base-cost:
+    slot: 12
+    material: EMERALD
+    name: "&aUpgrade Base Cost"
+    lore:
+      - "&7Current: &f{value}"
+  marketplace-enabled:
+    slot: 13
+    material: CHEST_MINECART
+    name: "&dMarketplace"
+    lore:
+      - "&7Current: &f{value}"
+  default-pvp:
+    slot: 14
+    material: IRON_SWORD
+    name: "&cDefault PVP Flag"
+    lore:
+      - "&7Current: &f{value}"

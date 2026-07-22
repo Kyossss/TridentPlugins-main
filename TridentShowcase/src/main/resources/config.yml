@@ -1,0 +1,43 @@
+# TridentShowcase — general settings (edit freely)
+
+# CoinsEngine currency id used with TridentCore economy (when TridentCore + CoinsEngine are present)
+economy-currency: coins
+
+# Armor stand rotation per tick (degrees). Set 0 to disable spin.
+rotation-degrees-per-tick: 1.5
+
+# Vertical offset above the block center for the floating model (blocks)
+display-y-offset: 1.15
+
+# Max distance to target a block for /ts create
+block-reach: 6
+
+# Defaults applied when adding a catalog entry (/ts add)
+defaults:
+  price: 100
+  stock: -1
+
+# Max quantity a player can buy in one transaction (-1 = unlimited)
+max-purchase-quantity: 64
+
+messages:
+  prefix: "<gold>[Showcase] </gold>"
+  no-permission: "<red>No permission.</red>"
+  nexo-required: "<red>Nexo must be installed and the item id must exist.</red>"
+  catalog-exists: "<red>That catalog id already exists.</red>"
+  catalog-missing: "<red>Unknown catalog item.</red>"
+  no-block: "<gray>Look at a solid block within reach.</gray>"
+  placed: "<green>Showcase placed.</green>"
+  pending-placement: "<yellow>Left-click a block to place this showcase.</yellow>"
+  economy-missing: "<red>Economy is not available.</red>"
+  insufficient-funds: "<red>Not enough balance.</red>"
+  insufficient-stock: "<red>Not enough stock.</red>"
+  purchase-success: "<green>Purchased <white>{amount}</white>x for <white>{total}</white>.</green>"
+  inventory-full: "<yellow>Some items were dropped at your feet.</yellow>"
+  removed-catalog: "<gray>Removed catalog entry and its showcases.</gray>"
+
+gui-titles:
+  catalog-pick: "<dark_aqua>Select item to place"
+  purchase: "<gold>Purchase"
+  admin-catalog: "<dark_purple>Showcase catalog"
+  admin-edit: "<light_purple>Edit item"

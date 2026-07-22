@@ -1,0 +1,14 @@
+name: TridentCore
+version: '1.0.0'
+main: me.mork.core.TridentCore
+api-version: '1.21'
+prefix: TridentPrefix
+load: STARTUP
+authors: [ M0rkkk ]
+description: Core framework for all Trident plugins. Handles profiles, services, events, and shared systems. 
+softdepend: [CoinsEngine, NightCore]
+
+commands:
+  trident:
+    description: Trident command router
+    usage: /trident <module> <args>

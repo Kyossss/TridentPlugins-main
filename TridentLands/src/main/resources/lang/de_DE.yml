@@ -1,0 +1,10 @@
+messages:
+  no-permission: "<red>Keine Berechtigung."
+  claim-created: "<green>Chunk beansprucht."
+  claim-denied: "<red>Du kannst hier nicht claimen."
+  claim-unclaimed: "<yellow>Chunk freigegeben."
+  enter-claim: "&aDu betrittst Claim <e>{claim}"
+  leave-claim: "&7Du hast Claim <f>{claim}</f> verlassen"
+  tax-warning: "<yellow>Die Steuer fuer dein Claim ist bald faellig."
+  market-purchase: "<green>Du hast Claim <e>{claim}</e> gekauft."
+  admin-notice: "<red>[Admin] {message}"

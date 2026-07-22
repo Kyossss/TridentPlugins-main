@@ -1,0 +1,19 @@
+name: TridentBackpack
+version: '1.0.0'
+main: me.mork.backpack.TridentBackpack
+api-version: '1.21'
+prefix: TridentPrefix
+authors: [ M0rkkk ]
+
+depend:
+  - TridentCore
+  - TridentRanks
+
+softdepend:
+  - TridentMenu
+  - Nexo
+description: Backpack system for TridentSMP.
+
+permissions:
+  trident.backpack.admin:
+    default: op

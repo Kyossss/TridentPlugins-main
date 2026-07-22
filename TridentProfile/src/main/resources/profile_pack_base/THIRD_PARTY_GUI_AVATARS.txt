@@ -1,0 +1,3 @@
+GUI Avatars (item definitions + avatar item models only; shaders are from Fancy Player Models in this pack)
+Source: https://github.com/JNNGL/vanilla-shaders/tree/main/gui_avatars
+License: MIT (see upstream repository LICENSE)

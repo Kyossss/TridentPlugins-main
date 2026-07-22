@@ -1,0 +1,166 @@
+database:
+  type: SQLITE
+  sqlite-file: lands.db
+  mysql:
+    host: localhost
+    port: 3306
+    database: tridentlands
+    username: root
+    password: password
+    pool-size: 10
+
+claims:
+  cost-per-chunk: 100.0
+  expansion-cost: 100.0
+  max-chunks-per-player: 50
+  max-claims-per-player: 5
+  max-chunks-per-world: 100000
+  auto-claim-enabled: true
+  save-on-gui-change: true
+
+teleport:
+  delay: 5
+  combat-block: true
+  safe-teleport: true
+
+protection:
+  block-break: true
+  block-place: true
+  container-access: true
+  door-use: true
+  redstone-use: true
+
+visual:
+  border-particles: true
+  border-duration: 10
+
+flags:
+  pvp: false
+  mob-spawn: true
+  fire-spread: false
+  redstone: true
+  chest-access: true
+  villager-trading: true
+  explosions: false
+  item-pickup: true
+
+economy:
+  enabled: true
+  claim-cost: 100
+  expansion-cost: 100
+  upgrade-cost: 500
+
+tax:
+  enabled: true
+  cost-per-chunk: 10
+  interval-hours: 24
+  unpaid-grace-hours: 48
+
+abandon:
+  enabled: true
+  inactivity-days: 30
+
+marketplace:
+  enabled: true
+  allow-abandoned-purchase: true
+
+map:
+  size: 5
+  dynmap:
+    enabled: true
+  bluemap:
+    enabled: true
+
+names:
+  max-length: 24
+
+icons:
+  available:
+    - farm
+    - castle
+    - mine
+    - village
+    - tower
+
+antigrief:
+  enabled: true
+  block-break-threshold: 50
+  tnt-threshold: 10
+  lava-threshold: 10
+  container-threshold: 20
+  window-seconds: 60
+
+power:
+  enabled: false
+  power-per-player: 10
+  power-per-claim: 5
+
+worlds:
+  world: true
+  world_nether: false
+  world_the_end: false
+
+upgrades:
+  tiers:
+    "1":
+      max-chunks: 4
+      max-members: 5
+      allow-special-flags: false
+      protection-strength: 1
+      cost: 0
+    "2":
+      max-chunks: 9
+      max-members: 10
+      allow-special-flags: false
+      protection-strength: 2
+      cost: 500
+    "3":
+      max-chunks: 16
+      max-members: 15
+      allow-special-flags: true
+      protection-strength: 3
+      cost: 1000
+    "4":
+      max-chunks: 25
+      max-members: 20
+      allow-special-flags: true
+      protection-strength: 4
+      cost: 2000
+
+events:
+  double-claim:
+    multiplier: 2
+  free-claim-day:
+    multiplier: 0
+  war-weekend:
+    multiplier: 1
+
+border:
+  mode: PARTICLE
+  duration-seconds: 10
+  show-corners: true
+  height: 5
+
+lang:
+  default: en_US
+
+backup:
+  folder: backups
+  retention-count: 20
+  include-logs: false
+  auto-hours: 0
+
+debug:
+  enabled: false
+
+messages:
+  enter:
+    text: "&aEntering claim of &e{owner}"
+    title: "&aClaim"
+    subtitle: "&7Owned by &e{owner}"
+    actionbar: "&aEntered {owner}'s claim"
+  leave:
+    text: "&7You left the claim."
+    title: "&7Wilderness"
+    subtitle: "&fUnclaimed land"
+    actionbar: "&7Now in wilderness"
